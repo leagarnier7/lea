@@ -1,0 +1,185 @@
+/*
+  Réglages visuels à modifier :
+  --police-texte : police principale.
+  --police-titre : police des titres.
+  --couleur-texte : couleur du texte principal.
+  --couleur-discrete : couleur des textes secondaires.
+  --couleur-fond : fond général du site.
+  --couleur-surface : fond des cartes et blocs.
+  --couleur-accent : couleur des détails éditoriaux.
+  --couleur-accent-clair : fond des étiquettes.
+  --couleur-contour : couleur des bordures.
+  --arrondi : arrondi des coins.
+  --epaisseur-contour : épaisseur des bordures.
+  --espacement-hero : espace autour de l'en-tête.
+  --espacement-section : espace entre les sections.
+  --hauteur-image-principale : hauteur de l'image principale d'un projet.
+  --hauteur-vignette : hauteur des vignettes de projet.
+  --hauteur-galerie : hauteur des images de galerie.
+*/
+:root {
+  --police-texte: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --police-titre: Georgia, "Times New Roman", serif;
+  --couleur-texte: #20231f;
+  --couleur-discrete: #6b7068;
+  --couleur-fond: #f5f1ea;
+  --couleur-surface: #fffdf8;
+  --couleur-accent: #84624f;
+  --couleur-accent-clair: #e8dfd5;
+  --couleur-contour: #d9d0c3;
+  --taille-texte: 1rem;
+  --taille-meta: 0.82rem;
+  --taille-titre: clamp(3rem, 8vw, 7rem);
+  --taille-section: clamp(1.6rem, 3vw, 2.4rem);
+  --taille-carte: 1.35rem;
+  --interligne: 1.65;
+  --arrondi: 0.35rem;
+  --epaisseur-contour: 1px;
+  --epaisseur-lien: 1px;
+  --decalage-lien: 0.18em;
+  --espacement-hero: clamp(4rem, 9vw, 8rem);
+  --espacement-section: clamp(3rem, 6vw, 5rem);
+  --espacement-carte: 1.25rem;
+  --hauteur-image-principale: clamp(22rem, 58vw, 40rem);
+  --hauteur-vignette: 18rem;
+  --hauteur-galerie: 24rem;
+  --largeur-complete: 100%;
+  --ombre-carte: none;
+  --zero: 0;
+}
+
+/* Zone générale du document */
+body {
+  background: var(--couleur-fond);
+  color: var(--couleur-texte);
+  font-family: var(--police-texte);
+  font-size: var(--taille-texte);
+  line-height: var(--interligne);
+}
+
+/* Zone des liens */
+a {
+  color: var(--couleur-texte);
+  text-decoration-color: var(--couleur-accent);
+  text-decoration-thickness: var(--epaisseur-lien);
+  text-underline-offset: var(--decalage-lien);
+}
+
+/* Zone des titres */
+h1,
+h2,
+h3 {
+  color: var(--couleur-texte);
+  font-family: var(--police-titre);
+  font-weight: normal;
+  line-height: var(--interligne);
+}
+
+/* Zone du grand titre */
+h1 {
+  font-size: var(--taille-titre);
+}
+
+/* Zone des titres de section */
+h2 {
+  font-size: var(--taille-section);
+}
+
+/* Zone des titres de cartes */
+.project-card h2 {
+  font-size: var(--taille-carte);
+}
+
+/* Zone d'en-tête */
+.site-hero {
+  border-bottom: var(--epaisseur-contour) solid var(--couleur-contour);
+  margin-bottom: var(--espacement-section);
+  padding-bottom: var(--espacement-hero);
+}
+
+/* Zone des sections */
+.site-section {
+  margin-bottom: var(--espacement-section);
+}
+
+/* Zone des métadonnées */
+.meta {
+  color: var(--couleur-accent);
+  font-size: var(--taille-meta);
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* Zone des cartes de projet */
+.project-card {
+  background: var(--couleur-surface);
+  border: var(--epaisseur-contour) solid var(--couleur-contour);
+  border-radius: var(--arrondi);
+  box-shadow: var(--ombre-carte);
+  color: var(--couleur-texte);
+  overflow: hidden;
+}
+
+/* Zone des images */
+.project-thumb,
+.main-image,
+.gallery-image {
+  border-radius: var(--arrondi);
+  object-fit: cover;
+  width: var(--largeur-complete);
+}
+
+/* Zone des vignettes */
+.project-thumb {
+  border-bottom: var(--epaisseur-contour) solid var(--couleur-contour);
+  border-radius: var(--arrondi) var(--arrondi) var(--zero) var(--zero);
+  height: var(--hauteur-vignette);
+}
+
+/* Zone de l'image principale */
+.main-image {
+  border: var(--epaisseur-contour) solid var(--couleur-contour);
+  height: var(--hauteur-image-principale);
+  margin-bottom: var(--espacement-section);
+}
+
+/* Zone des images de galerie */
+.gallery-image {
+  border: var(--epaisseur-contour) solid var(--couleur-contour);
+  height: var(--hauteur-galerie);
+}
+
+/* Zone des listes de contact */
+.contact-list {
+  margin-bottom: var(--zero);
+}
+
+/* Zone des libellés de contact */
+.contact-list dt {
+  color: var(--couleur-discrete);
+  font-size: var(--taille-meta);
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* Zone des valeurs de contact */
+.contact-list dd {
+  border-bottom: var(--epaisseur-contour) solid var(--couleur-contour);
+  margin-bottom: var(--espacement-carte);
+  padding-bottom: var(--espacement-carte);
+}
+
+/* Zone des étiquettes */
+.tag {
+  background: var(--couleur-accent-clair);
+  border: var(--epaisseur-contour) solid var(--couleur-contour);
+  border-radius: var(--arrondi);
+  color: var(--couleur-texte);
+  padding: var(--espacement-carte);
+}
+
+/* Zone du lien de retour */
+.back-link {
+  color: var(--couleur-accent);
+  font-weight: bold;
+}

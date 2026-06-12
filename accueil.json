@@ -1,0 +1,22 @@
+{
+  "nom": "Oppidum Rénovation",
+  "ligne_metier": "Architecte d'intérieur et designer d'espace au sein d'Oppidum Rénovation, j'accompagne les projets de rénovation de la conception à la livraison : plans, aménagement, coordination et suivi de chantier jusqu'à la réalisation finale.",
+  "accroche": "Architecture intérieure et scénographie sur la Côte d'Azur.",
+  "a_propos": "Diplômé en design d'espace, je travaille sur des projets d'architecture intérieure et de scénographie, du concept aux plans d'exécution.",
+  "email": "lg.oppidum.renovation@gmail.com",
+  "telephone": "06 12 34 56 78",
+  "ville": "Nice",
+  "instagram": {
+    "handle": "@oppidum-renovation_nice",
+    "url": "https://www.instagram.com/oppidum-renovation_nice"
+  },
+  "logiciels": [
+    "SketchUp",
+    "D5 render",
+    "AutoCAD",
+    "Photoshop"
+  ],
+  "projets": [
+    "majestic"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "titre": "Le Majestic",
+  "slug": "majestic",
+  "discipline": "Architecture intérieure",
+  "annee": 2025,
+  "lieu": "Nice",
+  "batiment": "Le Majestic",
+  "type": "Appartement",
+  "surface": "250 m²",
+  "categorie": "Rénovation totale",
+  "accroche": "Rénovation complète d'un appartement de 250 m² au Majestic à Nice, dans le respect du style et du charme d'origine.",
+  "description": "Situé au sein du Majestic à Nice, ce projet porte sur la rénovation totale d'un appartement de 250 m². L'enjeu principal consiste à moderniser les espaces, améliorer le confort et adapter les usages contemporains tout en conservant l'élégance, les proportions et les éléments de caractère qui font l'identité du lieu.",
+  "intention": "Préserver l'âme de l'appartement tout en lui apportant une lecture plus fluide, fonctionnelle et actuelle. Le projet cherche l'équilibre entre patrimoine et confort moderne, avec une attention particulière portée aux détails, aux matières, aux volumes et à la cohérence d'ensemble.",
+  "mission": [
+    "Relevé et analyse de l'existant",
+    "Conception des nouveaux aménagements",
+    "Plans d'agencement et plans techniques",
+    "Choix des matériaux, finitions et ambiances",
+    "Coordination des interventions",
+    "Suivi de chantier jusqu'à la livraison"
+  ],
+  "objectifs": [
+    "Réaliser une rénovation totale de l'appartement",
+    "Conserver le style et le charme d'origine",
+    "Valoriser les volumes existants",
+    "Améliorer le confort et la fonctionnalité des espaces",
+    "Créer une harmonie entre éléments anciens et interventions contemporaines"
+  ],
+  "elements_conserves": [
+    "Charme architectural d'origine",
+    "Proportions des pièces",
+    "Détails décoratifs existants",
+    "Esprit patrimonial du lieu"
+  ],
+  "espaces_travailles": [
+    "Entrée",
+    "Salon",
+    "Salle à manger",
+    "Cuisine",
+    "Chambres",
+    "Salles de bain",
+    "Circulations"
+  ],
+  "mots_cles": [
+    "rénovation totale",
+    "appartement ancien",
+    "architecture intérieure",
+    "patrimoine",
+    "Nice",
+    "Le Majestic"
+  ],
+  "images": [
+    "hero.jpeg",
+    "1.jpg",
+    "vue salle.jpg"
+  ]
+}
